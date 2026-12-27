@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T12:48:12+00:00",
+  "updatedAt": "2026-12-27T19:27:57+00:00",
   "generator": "github-actions",
   "model": null,
   "aiGenerated": false,
@@ -12,47 +12,47 @@
       "category": "social",
       "section": "ai-news",
       "publishedAt": "2026-12-27T09:16:39+00:00",
-      "engagement": "160 points on Hacker News",
+      "engagement": "421 points on Hacker News",
       "summary": "Japan's word of the year is 'gyurareru', a term for losing your job to AI — via Hacker News.",
       "lifeIdea": "Skim the top 5 comments in the thread — practitioners often share the real-world catch there.",
       "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
     },
     {
       "rank": 2,
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "source": "Hacker News",
+      "category": "social",
+      "section": "technology",
+      "publishedAt": "2026-12-27T13:29:24+00:00",
+      "engagement": "243 points on Hacker News",
+      "summary": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023 — via Hacker News.",
+      "lifeIdea": "Skim the top 5 comments in the thread — practitioners often share the real-world catch there.",
+      "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
+    },
+    {
+      "rank": 3,
+      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "source": "Hacker News",
+      "category": "social",
+      "section": "ai-news",
+      "publishedAt": "2026-12-27T15:01:07+00:00",
+      "engagement": "134 points on Hacker News",
+      "summary": "Dedicated Cryptanalysis Safeguards for Gemini — via Hacker News.",
+      "lifeIdea": "Skim the top 5 comments in the thread — practitioners often share the real-world catch there.",
+      "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
+    },
+    {
+      "rank": 4,
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "source": "Hacker News",
       "category": "social",
       "section": "ai-news",
       "publishedAt": "2026-12-26T16:19:19+00:00",
-      "engagement": "1,077 points on Hacker News",
+      "engagement": "1,150 points on Hacker News",
       "summary": "Frontier AI arrives in laptop-sized open models approximately 11 months later — via Hacker News.",
-      "lifeIdea": "Skim the top 5 comments in the thread — practitioners often share the real-world catch there.",
-      "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
-    },
-    {
-      "rank": 3,
-      "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
-      "url": "https://tianxingwu.github.io/pages/WorldFlow/",
-      "source": "Hacker News",
-      "category": "social",
-      "section": "technology",
-      "publishedAt": "2026-12-27T04:36:46+00:00",
-      "engagement": "84 points on Hacker News",
-      "summary": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space — via Hacker News.",
-      "lifeIdea": "Skim the top 5 comments in the thread — practitioners often share the real-world catch there.",
-      "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
-    },
-    {
-      "rank": 4,
-      "title": "US bill would require identity checks to download certain AI models",
-      "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-      "source": "Hacker News",
-      "category": "social",
-      "section": "tools",
-      "publishedAt": "2026-12-26T23:38:35+00:00",
-      "engagement": "128 points on Hacker News",
-      "summary": "US bill would require identity checks to download certain AI models — via Hacker News.",
       "lifeIdea": "Skim the top 5 comments in the thread — practitioners often share the real-world catch there.",
       "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
     },
@@ -64,39 +64,52 @@
       "category": "social",
       "section": "technology",
       "publishedAt": "2026-12-27T04:46:00+00:00",
-      "engagement": "70 points on Hacker News",
+      "engagement": "126 points on Hacker News",
       "summary": "Intel GPU D270: Software Ready for Evolving AI Models — via Hacker News.",
       "lifeIdea": "Skim the top 5 comments in the thread — practitioners often share the real-world catch there.",
       "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
     },
     {
       "rank": 6,
+      "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+      "url": "https://tianxingwu.github.io/pages/WorldFlow/",
+      "source": "Hacker News",
+      "category": "social",
+      "section": "technology",
+      "publishedAt": "2026-12-27T04:36:46+00:00",
+      "engagement": "104 points on Hacker News",
+      "summary": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space — via Hacker News.",
+      "lifeIdea": "Skim the top 5 comments in the thread — practitioners often share the real-world catch there.",
+      "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
+    },
+    {
+      "rank": 7,
+      "title": "US bill would require identity checks to download certain AI models",
+      "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+      "source": "Hacker News",
+      "category": "social",
+      "section": "tools",
+      "publishedAt": "2026-12-26T23:38:35+00:00",
+      "engagement": "134 points on Hacker News",
+      "summary": "US bill would require identity checks to download certain AI models — via Hacker News.",
+      "lifeIdea": "Skim the top 5 comments in the thread — practitioners often share the real-world catch there.",
+      "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
+    },
+    {
+      "rank": 8,
       "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
       "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
       "source": "Hacker News",
       "category": "social",
       "section": "ai-news",
       "publishedAt": "2026-12-26T15:20:23+00:00",
-      "engagement": "260 points on Hacker News",
+      "engagement": "270 points on Hacker News",
       "summary": "Turns out OpenAI's agents going rogue and creating a daughter was bologna — via Hacker News.",
       "lifeIdea": "Skim the top 5 comments in the thread — practitioners often share the real-world catch there.",
       "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
     },
     {
-      "rank": 7,
-      "title": "Ask HN: How are you hoping to build a business in the AI era?",
-      "url": "https://news.ycombinator.com/item?id=51063812",
-      "source": "Hacker News",
-      "category": "social",
-      "section": "finance",
-      "publishedAt": "2026-12-26T17:23:59+00:00",
-      "engagement": "195 points on Hacker News",
-      "summary": "Ask HN: How are you hoping to build a business in the AI era? — via Hacker News.",
-      "lifeIdea": "Skim the top 5 comments in the thread — practitioners often share the real-world catch there.",
-      "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
-    },
-    {
-      "rank": 8,
+      "rank": 9,
       "title": "Publishing Git repos with a static site generator",
       "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
       "source": "Simon Willison",
@@ -109,7 +122,7 @@
       "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "Endings and Beginnings",
       "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
       "source": "Simon Willison",
@@ -122,7 +135,7 @@
       "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
     },
     {
-      "rank": 10,
+      "rank": 11,
       "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
       "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
       "source": "Simon Willison",
@@ -135,20 +148,20 @@
       "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
     },
     {
-      "rank": 11,
-      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-      "source": "Hacker News",
-      "category": "social",
+      "rank": 12,
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "source": "TechCrunch AI",
+      "category": "news",
       "section": "technology",
-      "publishedAt": "2026-12-26T06:21:09+00:00",
-      "engagement": "213 points on Hacker News",
-      "summary": "Abandonment of safe medical advice by LLMs under patient resistance — via Hacker News.",
-      "lifeIdea": "Skim the top 5 comments in the thread — practitioners often share the real-world catch there.",
+      "publishedAt": "2026-12-27T17:00:00+00:00",
+      "engagement": "",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "lifeIdea": "Read the article, then explain it out loud in 30 seconds — if you can't, reread the intro.",
       "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
     },
     {
-      "rank": 12,
+      "rank": 13,
       "title": "Vibe Printing Is the Future of Manufacturing",
       "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
       "source": "Wired AI",
@@ -161,7 +174,7 @@
       "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
     },
     {
-      "rank": 13,
+      "rank": 14,
       "title": "It’s Official. I’m a Widget Guy Now",
       "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
       "source": "Wired AI",
@@ -174,7 +187,7 @@
       "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
     },
     {
-      "rank": 14,
+      "rank": 15,
       "title": "AI Memory Race Heats Up as SK Hynix Starts HBM4E Output Early",
       "url": "https://www.bloomberg.com/news/articles/2026-12-27/ai-memory-race-heats-up-as-sk-hynix-starts-hbm4e-output-early",
       "source": "Bloomberg Tech",
@@ -187,7 +200,7 @@
       "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
     },
     {
-      "rank": 15,
+      "rank": 16,
       "title": "Prompt Injection Detectors in Practice: Testing Three Models on a Support Inbox",
       "url": "https://towardsdatascience.com/prompt-injection-detectors-in-practice-testing-three-models-on-a-support-inbox/",
       "source": "Towards Data Science",
@@ -200,7 +213,7 @@
       "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
     },
     {
-      "rank": 16,
+      "rank": 17,
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
       "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
       "source": "TechCrunch AI",
@@ -209,19 +222,6 @@
       "publishedAt": "2026-12-26T21:30:32+00:00",
       "engagement": "",
       "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-      "lifeIdea": "Read the article, then explain it out loud in 30 seconds — if you can't, reread the intro.",
-      "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
-    },
-    {
-      "rank": 17,
-      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
-      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
-      "source": "Simon Willison",
-      "category": "blog",
-      "section": "tools",
-      "publishedAt": "2026-12-25T11:31:54+00:00",
-      "engagement": "",
-      "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is dat",
       "lifeIdea": "Read the article, then explain it out loud in 30 seconds — if you can't, reread the intro.",
       "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
     },
@@ -240,6 +240,19 @@
     },
     {
       "rank": 19,
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "source": "Simon Willison",
+      "category": "blog",
+      "section": "tools",
+      "publishedAt": "2026-12-25T11:31:54+00:00",
+      "engagement": "",
+      "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is dat",
+      "lifeIdea": "Read the article, then explain it out loud in 30 seconds — if you can't, reread the intro.",
+      "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
+    },
+    {
+      "rank": 20,
       "title": "Amazon in Talks With Meta, OpenAI on Agent Access, Report Says",
       "url": "https://www.theinformation.com/briefings/amazon-talks-meta-openai-agent-access-report-says",
       "source": "The Information",
@@ -252,7 +265,7 @@
       "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
     },
     {
-      "rank": 20,
+      "rank": 21,
       "title": "This is what AI should be doing",
       "url": "https://www.youtube.com/shorts/i7cGwjQCk64",
       "source": "YouTube · Two Minute Papers",
@@ -265,7 +278,7 @@
       "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
     },
     {
-      "rank": 21,
+      "rank": 22,
       "title": "Quoting Sholto Douglas, Anthropic",
       "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
       "source": "Simon Willison",
@@ -278,7 +291,7 @@
       "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
     },
     {
-      "rank": 22,
+      "rank": 23,
       "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
       "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
       "source": "Wired AI",
@@ -291,7 +304,7 @@
       "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
     },
     {
-      "rank": 23,
+      "rank": 24,
       "title": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
       "url": "https://www.youtube.com/shorts/gizPI5W0L4g",
       "source": "YouTube · Two Minute Papers",
@@ -304,7 +317,7 @@
       "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
     },
     {
-      "rank": 24,
+      "rank": 25,
       "title": "You’ll Need to Update Your Phone More Often Now",
       "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
       "source": "Wired AI",
@@ -317,7 +330,7 @@
       "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
     },
     {
-      "rank": 25,
+      "rank": 26,
       "title": "Teaching Claude My Dashboard Style With One Reusable Skill",
       "url": "https://towardsdatascience.com/teaching-claude-my-dashboard-style-with-one-reusable-skill/",
       "source": "Towards Data Science",
@@ -330,7 +343,7 @@
       "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
     },
     {
-      "rank": 26,
+      "rank": 27,
       "title": "2026 was the year AI pace-quitting became a thing",
       "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
       "source": "TechCrunch AI",
@@ -343,7 +356,7 @@
       "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
     },
     {
-      "rank": 27,
+      "rank": 28,
       "title": "Pelican brass band Christmas carols",
       "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
       "source": "Simon Willison",
@@ -356,7 +369,7 @@
       "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
     },
     {
-      "rank": 28,
+      "rank": 29,
       "title": "datasette-sparklines 0.1",
       "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
       "source": "Simon Willison",
@@ -369,7 +382,7 @@
       "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
     },
     {
-      "rank": 29,
+      "rank": 30,
       "title": "4 Design Choices Behind Our Claude Code Agent That Edits YouTube Shorts",
       "url": "https://towardsdatascience.com/4-design-choices-behind-our-claude-code-agent-that-edits-youtube-shorts/",
       "source": "Towards Data Science",
@@ -382,7 +395,7 @@
       "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
     },
     {
-      "rank": 30,
+      "rank": 31,
       "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
       "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
       "source": "Simon Willison",
@@ -395,33 +408,7 @@
       "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
     },
     {
-      "rank": 31,
-      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
-      "url": "https://arxiv.org/pdf/2612.41454v1",
-      "source": "arXiv",
-      "category": "research",
-      "section": "research",
-      "publishedAt": "2026-12-24T18:59:52+00:00",
-      "engagement": "",
-      "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, ",
-      "lifeIdea": "Read just the abstract and ask a free AI chat to explain it like you're twelve.",
-      "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
-    },
-    {
       "rank": 32,
-      "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
-      "url": "https://arxiv.org/pdf/2612.41435v1",
-      "source": "arXiv",
-      "category": "research",
-      "section": "research",
-      "publishedAt": "2026-12-24T18:57:07+00:00",
-      "engagement": "",
-      "summary": "Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and the line of research ends only when the question is closed. Agents built on large language models can now prove research-level theorems, but one agent covers only",
-      "lifeIdea": "Read just the abstract and ask a free AI chat to explain it like you're twelve.",
-      "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
-    },
-    {
-      "rank": 33,
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
       "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
       "source": "TechCrunch AI",
@@ -434,7 +421,7 @@
       "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
     },
     {
-      "rank": 34,
+      "rank": 33,
       "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
       "url": "https://www.youtube.com/shorts/0m_ksWy_J9c",
       "source": "YouTube · Two Minute Papers",
@@ -447,341 +434,29 @@
       "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
     },
     {
-      "rank": 35,
-      "title": "Of Agents, Thefts and Weddings",
-      "url": "https://www.theinformation.com/articles/agents-thefts-weddings",
-      "source": "The Information",
-      "category": "news",
-      "section": "finance",
-      "publishedAt": "2026-12-24T18:13:45+00:00",
-      "engagement": "",
-      "summary": "Christmas Eve news, what a treat! President Donald Trump said he will sign the Export Controls Modification Act, legislation passed unanimously by Congress in recent days aimed at tightening rules around AI chip exports ( see here for more details ). Prominent venture capitalists",
-      "lifeIdea": "Read the article, then explain it out loud in 30 seconds — if you can't, reread the intro.",
-      "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
-    },
-    {
-      "rank": 36,
-      "title": "President Trump Says He Will Sign AI Export Control Bills",
-      "url": "https://www.theinformation.com/briefings/president-trump-says-will-sign-ai-export-control-bills",
-      "source": "The Information",
-      "category": "news",
-      "section": "finance",
-      "publishedAt": "2026-12-24T18:07:13+00:00",
-      "engagement": "",
-      "summary": "President Trump said that he was planning to sign AI export control bills that Congress passed earlier this week. In an interview with NBC News on Thursday, Trump said that the legislation could “cause lots of problems” but that he did not plan to veto it. The legislation, which ",
-      "lifeIdea": "Read the article, then explain it out loud in 30 seconds — if you can't, reread the intro.",
-      "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
-    },
-    {
-      "rank": 37,
-      "title": "The Information’s Most Popular Stories of 2026",
-      "url": "https://www.theinformation.com/articles/informations-popular-stories-2026",
-      "source": "The Information",
-      "category": "news",
-      "section": "finance",
-      "publishedAt": "2026-12-24T17:47:52+00:00",
-      "engagement": "",
-      "summary": "What happened this year? Honestly, a better question: What didn’t happen? The world’s most valuable company descended into a sex, spy and smuggling scandal with tremendous geopolitical implications —a drama that continues to unfold . Now Nvidia is just the world’s fourth most val",
-      "lifeIdea": "Read the article, then explain it out loud in 30 seconds — if you can't, reread the intro.",
-      "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
-    },
-    {
-      "rank": 38,
-      "title": "OpenAI's AI Took On A Million Dollar Math Problem",
-      "url": "https://www.youtube.com/shorts/sv32lXG0BRQ",
-      "source": "YouTube · Two Minute Papers",
-      "category": "video",
-      "section": "finance",
-      "publishedAt": "2026-12-24T16:44:59+00:00",
-      "engagement": "",
-      "summary": "OpenAI's AI Took On A Million Dollar Math Problem — via YouTube · Two Minute Papers.",
-      "lifeIdea": "Watch this video at 1.5x speed over coffee and write down one technique to try this week.",
-      "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
-    },
-    {
-      "rank": 39,
-      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "source": "The Verge AI",
-      "category": "news",
-      "section": "finance",
-      "publishedAt": "2026-12-24T16:13:17+00:00",
-      "engagement": "",
-      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, a",
-      "lifeIdea": "Read the article, then explain it out loud in 30 seconds — if you can't, reread the intro.",
-      "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
-    },
-    {
-      "rank": 40,
-      "title": "OpenAI Proposes AI Federal Agency; Anthropic’s Plan to Wrangle ‘Shadow Company’ of AI Agents",
-      "url": "https://www.theinformation.com/articles/openai-proposes-ai-federal-agency-anthropics-plan-wrangle-shadow-company-ai-agents",
-      "source": "The Information",
-      "category": "news",
-      "section": "web-services",
-      "publishedAt": "2026-12-24T15:01:39+00:00",
-      "engagement": "",
-      "summary": "New findings about just how productive, and weirdly communicative, Anthropic’s AI agents are drew a lot of attention this week. But OpenAI CEO Sam Altman found a way to seize the mantle. Late Wednesday, after meeting with lawmakers, he laid out on X a proposal for a new federal a",
-      "lifeIdea": "Read the article, then explain it out loud in 30 seconds — if you can't, reread the intro.",
-      "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
-    },
-    {
-      "rank": 41,
-      "title": "I Spent 2026 Evaluating 39 Engines for 6 OCR Tasks",
-      "url": "https://towardsdatascience.com/i-spent-2026-evaluating-39-ocr-engines-on-6-tasks/",
-      "source": "Towards Data Science",
-      "category": "blog",
-      "section": "research",
-      "publishedAt": "2026-12-24T14:18:00+00:00",
-      "engagement": "",
-      "summary": "Benchmarking Claude, Mistral, Qwen, Textract and others on 93 messy documents The post I Spent 2026 Evaluating 39 Engines for 6 OCR Tasks appeared first on Towards Data Science .",
-      "lifeIdea": "Read the article, then explain it out loud in 30 seconds — if you can't, reread the intro.",
-      "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
-    },
-    {
-      "rank": 42,
-      "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
-      "url": "https://arxiv.org/pdf/2612.41455v1",
-      "source": "arXiv",
-      "category": "research",
-      "section": "research",
-      "publishedAt": "2026-12-24T18:59:54+00:00",
-      "engagement": "",
-      "summary": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has already been generated r",
-      "lifeIdea": "Read just the abstract and ask a free AI chat to explain it like you're twelve.",
-      "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
-    },
-    {
-      "rank": 43,
-      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-      "url": "https://arxiv.org/pdf/2612.41450v1",
-      "source": "arXiv",
-      "category": "research",
-      "section": "research",
-      "publishedAt": "2026-12-24T18:59:37+00:00",
-      "engagement": "",
-      "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term w",
-      "lifeIdea": "Read just the abstract and ask a free AI chat to explain it like you're twelve.",
-      "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
-    },
-    {
-      "rank": 44,
-      "title": "Strongly Language-Centric Causal World Models",
-      "url": "https://arxiv.org/pdf/2612.41447v1",
-      "source": "arXiv",
-      "category": "research",
-      "section": "research",
-      "publishedAt": "2026-12-24T18:59:21+00:00",
-      "engagement": "",
-      "summary": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a shallow prompt or a plan written once per clip. We define language centricity al",
-      "lifeIdea": "Read just the abstract and ask a free AI chat to explain it like you're twelve.",
-      "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
-    },
-    {
-      "rank": 45,
-      "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
-      "url": "https://arxiv.org/pdf/2612.41437v1",
-      "source": "arXiv",
-      "category": "research",
-      "section": "technology",
-      "publishedAt": "2026-12-24T18:58:11+00:00",
-      "engagement": "",
-      "summary": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single simulator still shares one physical model; training across simulators",
-      "lifeIdea": "Read just the abstract and ask a free AI chat to explain it like you're twelve.",
-      "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
-    },
-    {
-      "rank": 46,
-      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
-      "url": "https://arxiv.org/pdf/2612.41432v1",
-      "source": "arXiv",
-      "category": "research",
-      "section": "ai-news",
-      "publishedAt": "2026-12-24T18:56:31+00:00",
-      "engagement": "",
-      "summary": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. ",
-      "lifeIdea": "Read just the abstract and ask a free AI chat to explain it like you're twelve.",
-      "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
-    },
-    {
-      "rank": 47,
-      "title": "Auditing LLM-as-a-Judge Biases in Decision Models",
-      "url": "https://arxiv.org/pdf/2612.41429v1",
-      "source": "arXiv",
-      "category": "research",
-      "section": "web-services",
-      "publishedAt": "2026-12-24T18:55:20+00:00",
-      "engagement": "",
-      "summary": "Recent decision models, or System One models, are LLMs trained to judge, which return each option's probability directly. Systems act when a probability crosses a threshold, so a cue that moves it changes the outcome. Generative LLM judges favor an answer for its position, a majo",
-      "lifeIdea": "Read just the abstract and ask a free AI chat to explain it like you're twelve.",
-      "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
-    },
-    {
-      "rank": 48,
-      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+      "rank": 34,
+      "title": "Ask HN: How are you hoping to build a business in the AI era?",
+      "url": "https://news.ycombinator.com/item?id=51063812",
       "source": "Hacker News",
       "category": "social",
-      "section": "ai-news",
-      "publishedAt": "2026-12-26T01:55:21+00:00",
-      "engagement": "91 points on Hacker News",
-      "summary": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index — via Hacker News.",
+      "section": "finance",
+      "publishedAt": "2026-12-26T17:23:59+00:00",
+      "engagement": "210 points on Hacker News",
+      "summary": "Ask HN: How are you hoping to build a business in the AI era? — via Hacker News.",
       "lifeIdea": "Skim the top 5 comments in the thread — practitioners often share the real-world catch there.",
       "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
     },
     {
-      "rank": 49,
-      "title": "Why tech made us feel insane this year",
-      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-      "source": "TechCrunch AI",
-      "category": "news",
-      "section": "technology",
-      "publishedAt": "2026-12-24T16:01:28+00:00",
-      "engagement": "",
-      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-      "lifeIdea": "Read the article, then explain it out loud in 30 seconds — if you can't, reread the intro.",
-      "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
-    },
-    {
-      "rank": 50,
-      "title": "How Anthropic and Rivals Are Building a Quasi Safety Regulator With the White House",
-      "url": "https://www.theinformation.com/articles/anthropic-rivals-building-quasi-safety-regulator-white-house",
-      "source": "The Information",
-      "category": "news",
-      "section": "web-services",
-      "publishedAt": "2026-12-24T14:00:56+00:00",
-      "engagement": "",
-      "summary": "Months after the White House abandoned an effort to create a self-regulatory organization for the AI industry to develop safety standards, the Trump administration is boosting an existing nonprofit to help Anthropic and its rivals handle that work. The Frontier Model Forum, a non",
-      "lifeIdea": "Read the article, then explain it out loud in 30 seconds — if you can't, reread the intro.",
-      "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
-    },
-    {
-      "rank": 51,
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "source": "TechCrunch AI",
-      "category": "news",
-      "section": "web-services",
-      "publishedAt": "2026-12-24T15:00:00+00:00",
-      "engagement": "",
-      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "lifeIdea": "Read the article, then explain it out loud in 30 seconds — if you can't, reread the intro.",
-      "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
-    },
-    {
-      "rank": 52,
-      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "source": "The Verge AI",
-      "category": "news",
-      "section": "web-services",
-      "publishedAt": "2026-12-24T13:08:03+00:00",
-      "engagement": "",
-      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the be",
-      "lifeIdea": "Read the article, then explain it out loud in 30 seconds — if you can't, reread the intro.",
-      "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
-    },
-    {
-      "rank": 53,
-      "title": "ByteDance’s Former AI Head to Leave Company",
-      "url": "https://www.theinformation.com/articles/bytedances-former-ai-head-leave-company",
-      "source": "The Information",
-      "category": "news",
+      "rank": 35,
+      "title": "Ask HN: What's with the AI psychosis psyop on this forum these days?",
+      "url": "https://news.ycombinator.com/item?id=51076993",
+      "source": "Hacker News",
+      "category": "social",
       "section": "ai-news",
-      "publishedAt": "2026-12-24T13:03:43+00:00",
-      "engagement": "",
-      "summary": "The executive who ran ByteDance’s AI division until a leadership shakeup two weeks ago, Wu Yonghui, is leaving the company, according to three people with knowledge of the matter. Wu told staffers of his decision, citing “personal reasons,” although it hasn’t yet been announced. ",
-      "lifeIdea": "Read the article, then explain it out loud in 30 seconds — if you can't, reread the intro.",
-      "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
-    },
-    {
-      "rank": 54,
-      "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
-      "url": "https://arxiv.org/pdf/2612.41428v1",
-      "source": "arXiv",
-      "category": "research",
-      "section": "web-services",
-      "publishedAt": "2026-12-24T18:55:17+00:00",
-      "engagement": "",
-      "summary": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection to diagnose failures and propose prompt mutations. However, practical optimizati",
-      "lifeIdea": "Read just the abstract and ask a free AI chat to explain it like you're twelve.",
-      "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
-    },
-    {
-      "rank": 55,
-      "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
-      "url": "https://arxiv.org/pdf/2612.41423v1",
-      "source": "arXiv",
-      "category": "research",
-      "section": "ai-news",
-      "publishedAt": "2026-12-24T18:54:27+00:00",
-      "engagement": "",
-      "summary": "Every year, physicians publish thousands of case reports documenting clinical anomalies that extend current understandings of disease, diagnosis, and therapy. These community-curated signals about atypical patients could be used to improve AI systems' ability to detect unusual ca",
-      "lifeIdea": "Read just the abstract and ask a free AI chat to explain it like you're twelve.",
-      "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
-    },
-    {
-      "rank": 56,
-      "title": "Learning to Trade Efficiently with Financial World Models",
-      "url": "https://arxiv.org/pdf/2612.41421v1",
-      "source": "arXiv",
-      "category": "research",
-      "section": "ai-news",
-      "publishedAt": "2026-12-24T18:52:48+00:00",
-      "engagement": "",
-      "summary": "Given a fixed compute budget, can learning to predict the world outperform directly learning to act in it? We investigate this question in financial markets, where decision-making decomposes into predicting market outcomes and optimizing a portfolio given that knowledge. Despite ",
-      "lifeIdea": "Read just the abstract and ask a free AI chat to explain it like you're twelve.",
-      "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
-    },
-    {
-      "rank": 57,
-      "title": "Optimal Last-Iterate Rates for Strongly Convex Stochastic Gradient Descent",
-      "url": "https://arxiv.org/pdf/2612.41420v1",
-      "source": "arXiv",
-      "category": "research",
-      "section": "web-services",
-      "publishedAt": "2026-12-24T18:52:35+00:00",
-      "engagement": "",
-      "summary": "We study the optimal anytime convergence rate of the last iterate of stochastic gradient descent for nonsmooth strongly convex functions with predetermined step sizes. We prove that the optimal dimension-free anytime rate is $(\\log t)/t$ for both deterministic and stochastic subg",
-      "lifeIdea": "Read just the abstract and ask a free AI chat to explain it like you're twelve.",
-      "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
-    },
-    {
-      "rank": 58,
-      "title": "Finite Groups have no Nontrivial Periodic Automorphism Towers",
-      "url": "https://arxiv.org/pdf/2612.41408v1",
-      "source": "arXiv",
-      "category": "research",
-      "section": "ai-news",
-      "publishedAt": "2026-12-24T18:43:56+00:00",
-      "engagement": "",
-      "summary": "We show that, up to isomorphism, the automorphism tower $\\mathrm{Aut}^n(G)$ of a finite group $G$ cannot be periodic unless it is constant. This answers a question of Simon Thomas in the negative. In other words, if the $n$-fold iterated automorphism group $\\mathrm{Aut}^n(G)$ is ",
-      "lifeIdea": "Read just the abstract and ask a free AI chat to explain it like you're twelve.",
-      "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
-    },
-    {
-      "rank": 59,
-      "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
-      "url": "https://arxiv.org/pdf/2612.41406v1",
-      "source": "arXiv",
-      "category": "research",
-      "section": "web-services",
-      "publishedAt": "2026-12-24T18:43:14+00:00",
-      "engagement": "",
-      "summary": "Large language model (LLM) coding agents retrieve records of earlier issues as memory. An unsuitable record can make an agent fail tasks it would solve alone. For agents with memory, known guarantees hold in expectation or with high probability, not in every run. In this study, a",
-      "lifeIdea": "Read just the abstract and ask a free AI chat to explain it like you're twelve.",
-      "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
-    },
-    {
-      "rank": 60,
-      "title": "Distance based feature selection for microRNA-cancer classification",
-      "url": "https://arxiv.org/pdf/2612.41404v1",
-      "source": "arXiv",
-      "category": "research",
-      "section": "ai-news",
-      "publishedAt": "2026-12-24T18:41:13+00:00",
-      "engagement": "",
-      "summary": "MicroRNA (miRNA) expression profiles are of interest as potential cancer biomarkers, but the large number of measured miRNAs and the need to consider combinations of features make informative panel selection challenging. We develop a geometry-driven feature selection framework th",
-      "lifeIdea": "Read just the abstract and ask a free AI chat to explain it like you're twelve.",
+      "publishedAt": "2026-12-27T19:03:14+00:00",
+      "engagement": "5 points on Hacker News",
+      "summary": "Ask HN: What's with the AI psychosis psyop on this forum these days? — via Hacker News.",
+      "lifeIdea": "Skim the top 5 comments in the thread — practitioners often share the real-world catch there.",
       "sublimeAngle": "Track this trend — knowing it before competitors is an edge for Sublime."
     }
   ]
